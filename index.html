@@ -13,28 +13,35 @@
     <p>
         <label for="nom">Nombre:</label>
         <input type="text" maxlength="6" 
-        name="nombre"
-        id="nom">
+        name="nombre" required
+        placeholder="Escriba su nombre completo"
+        id="nom"
+        value="Juan" disabled>
+    </p>
+     <p>
+        <label for="pob">Población:</label>
+        <input type="text"  maxlength="50"  value="Alcázar de San Juan" autofocus
+        name="pob" 
+        id="pob">
     </p>
     <p>
         <label for="contrase">Contraseña:</label>
         <input type="password" 
-        maxlength="6" 
-        name="contrase"
+        maxlength="8"  
+        minlength="4"
+        name="contrase" 
         id="contrase">
     </p>
     <p>
         <label for="hombre">Hombre:</label>
-        <input type="radio" value="H"
-        checked id="hombre" name="genero">
+        <input type="radio" value="H" checked id="hombre" name="genero">
         <label for="mujer">Mujer:</label> 
-        <input type="radio" value="M"
-        id="mujer" name="genero">
+        <input type="radio" value="M" id="mujer" name="genero">
     </p>
     <p>
         <label for="fumador">Fumador:</label> 
-        <input type="checkbox" name="fuma"
-        id="fumador">
+        <input checked  type="checkbox" name="fuma" 
+        id="fumador" >
     </p>
 </fieldset>
     <p>
@@ -54,35 +61,30 @@
         </p>
         <p>
             <label for="color">Color:</label>
-            <input type="color" name="color"
-            id="color">
+            <input type="color" name="color" id="color">
         </p>
         <p>
             <label for="fecha-nac">Fecha de Nacimiento:</label>
-            <input type="date" name="fecha-nac"
-            id="fecha-nac">
+            <input type="date" name="fecha-nac" id="fecha-nac">
         </p>
         <p>
             <label for="edad">Edad:</label>
-            <input type="number" name="edad"
+            <input type="number" name="edad" 
             id="edad" min="0" max="100">
         </p>
         <p>
             <label for="email">Email:</label>
-            <input type="email" name="email"
-            id="email">
+            <input type="email" name="email" id="email">
         </p>
         <p>
             <label for="foto">Adjuntar foto:</label>
-            <input type="file" name="foto"
-            id="foto">
+            <input type="file" name="foto" id="foto">
         </p>
     </p>
     <!--Botones de envio y reset-->
     <p>
         <input type="submit" value="Enviar">
-        <input type="reset"
-        value="reiniciar formulario">
+        <input type="reset" value="reiniciar formulario">
     </p>
     </form>
 </body>
